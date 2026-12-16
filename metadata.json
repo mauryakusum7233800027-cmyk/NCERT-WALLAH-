@@ -1,0 +1,6 @@
+{
+  "name": "NCERT Notes Hub",
+  "description": "Structured NCERT study notes, important questions, MCQs, quick revision, and downloadable PDFs for Classes 6 to 12 in English and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
